@@ -2,7 +2,14 @@ int tnNummer;
 Ausgabe: "Geben Sie Ihre Teilnehmernummer ein:";
 Eingabe: tnNummer;
 Boolean istGueltig=preufen(tnNummer);
-wenn istGueltig dann:
+wenn (istGueltig) dann:
     Ausgabe: TeilnehmerDaten;
+    Ausgabe: "Ausdrucken? 1=ja,2=nein";
+    int wahl;
+    Eingabe: wahl;
+        wenn (wahl==1) dann:
+            Ausgabe (Ausdruck):TeilnummerDaten;
+        ende wenn;
 sonst:
     Ausgabe: "Ungültig";
+ende wenn;
