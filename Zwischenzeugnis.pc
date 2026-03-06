@@ -1,0 +1,8 @@
+int tnNummer;
+Ausgabe: "Geben Sie Ihre Teilnehmernummer ein:";
+Eingabe: tnNummer;
+Boolean istGueltig=preufen(tnNummer);
+wenn istGueltig dann:
+    Ausgabe: TeilnehmerDaten;
+sonst:
+    Ausgabe: "Ungültig";

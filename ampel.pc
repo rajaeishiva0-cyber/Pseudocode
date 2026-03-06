@@ -1,0 +1,10 @@
+int farbe;
+Eingabe: farbe;
+vergleich farbe:
+    wenn 0 dann:
+        Ausgabe:"tik   tik";
+    wenn 1 dann:
+        Ausgabe:"tiktik";
+    sonst:
+        Ausgabe:"pieps";
+ende vergleich;
