@@ -9,6 +9,7 @@ wenn (istGueltig) dann:
     Eingabe: wahl;
         wenn (wahl==1) dann:
             Ausgabe (Ausdruck):TeilnummerDaten;
+
         ende wenn;
 sonst:
     Ausgabe: "Ungültig";

@@ -1,0 +1,8 @@
+int Zahl
+Eingabe:Zahl;
+wenn (Zahl%2 == 0) dann:
+    Zahl=Zahl*10;
+sonst:
+    Zahl=Zahl*5;
+ende wenn;
+Ausgabe: Zahl;

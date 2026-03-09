@@ -1,0 +1,40 @@
+string antwort;
+ausgabe:"Bitte n,s,w oder o eingeben:";
+eingabe:antwort;
+
+wenn (antwort==n) dann:
+    ausgabe:"Nord";
+sonst:
+    wenn (antwort==s) dann;
+        ausgabe:"Süd";
+    sonst:
+        wenn (antwort==w) dann;
+            ausgabe:"West";
+        sonst:
+            wenn (antwort==o) dann;
+                ausgabe:"Ost";
+            sonst:
+                ausgabe:"Fehler";
+            ende wenn;
+        ende wenn;
+    ende wenn;
+ende wenn;
+
+//Lösung 2:
+
+string antwort;
+ausgabe:"Bitte n,s,w oder o eingeben:";
+eingabe:antwort;
+
+vergleich antwort:
+    wenn "n" dann:
+        ausgabe:"Nord";
+    wenn "s" dann:  
+        ausgabe:"Süd"; 
+    wenn "w" dann:
+        ausgabe:"West";
+    wenn "o" dann:
+        ausgabe:"Ost";
+    sonst:
+        ausgabe:"Fehler";
+end vergleich;

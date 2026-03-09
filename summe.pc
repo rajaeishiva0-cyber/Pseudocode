@@ -1,0 +1,12 @@
+int zahl
+int summe=0;
+int count=0;
+wiederhole:
+    Ausgabe: "Geben Sie eine Zahl ein: ";
+    Eingabe: zahl;
+    summe = summe + zahl;
+    count = count + 1;
+solange summe <= 1000;
+Ausgabe: "Die Summe der eingegebenen Zahlen ist: " + summe;
+Ausgabe: "Die Anzahl der eingegebenen Zahlen ist: " + count;
+  

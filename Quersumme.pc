@@ -1,0 +1,8 @@
+int zahl
+int quersumme=0;
+Eingabe:zahl;
+solange (zahl > 0) :
+    quersumme = quersumme + (zahl % 10);
+    zahl = zahl / 10;
+ende solange;
+Ausgabe: quersumme;

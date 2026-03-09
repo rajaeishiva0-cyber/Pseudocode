@@ -1,0 +1,8 @@
+Ausgabe:"Countdown gestartet!":
+int i=10;
+solange (i > 0) dann:
+    Ausgabe: i;
+    i=i-1;
+ende solange;
+ausgabe:"Bääm!";
+ausgabe:"Countdown beendet!";

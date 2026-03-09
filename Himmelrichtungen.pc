@@ -1,0 +1,17 @@
+string antwort="";
+Eingabe: antwort;
+solange (antwort != "N" und antwort != "S" und antwort != "O" und antwort != "W") :
+    Ausgabe "Geben Sie (N, S, O, W) ein: "; 
+    Eingabe: antwort;
+ende solange;
+
+vergleiche antwort:
+    wenn antwort == "N":
+        Ausgabe "Nord";
+    wenn antwort == "S":
+        Ausgabe "Süd";  
+    wenn antwort == "O":
+        Ausgabe "Ost";
+    wenn antwort == "W":
+        Ausgabe "West";
+ende vergleiche;

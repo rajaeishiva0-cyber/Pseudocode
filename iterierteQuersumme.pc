@@ -1,0 +1,19 @@
+Funktion quersumme(int zahl): int
+    int erg=0
+    solange (zahl > 0) :
+        erg = erg + (zahl % 10);
+        zahl = zahl / 10;
+    ende solange;
+    Ausgabe:"Einfache Quersumme: " +erg;
+    Rückgabe: erg;
+ende Funktion;
+
+int zahl;
+Ausgabe: "Geben Sie eine Zahl ein: ";
+Eingabe: zahl;
+wiederhole:
+    zahl = quersumme(zahl);
+solange (zahl >9);
+Ausgabe:zahl;
+
+751354987

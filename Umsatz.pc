@@ -1,0 +1,16 @@
+Ausgabe: "Bitte geben Sie Ihren Umsatz ein:";
+double Umsatz, gerenze1, gerenze2,rabatt1.rabatt2;
+Eingabe: Umsatz;
+gerenze1=100;
+gerenze2=500;
+rabatt1=5; //5% Rabatt
+rabatt2=10;//10% Rabatt
+
+wenn (Umsatz > gerenze1) dann:
+    wenn (Umsatz <= gerenze2) dann:
+        umsatz=Umsatz*(100-rabatt1)/100;
+    sonst:
+        umsatz=Umsatz*(100-rabatt2)/100;
+    ende wenn;
+ende wenn;
+Ausgabe: umsatz;

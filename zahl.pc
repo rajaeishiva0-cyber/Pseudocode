@@ -1,0 +1,15 @@
+double zahl;
+ausgabe :"Bitte geben Sie eine Zahlzwischen 1000 und 9999 ein:",
+eingabe:zahl;
+wenn (zahl < 1000) und (zahl > 9999) dann:
+    ausgabe:"Die Zahl ist ungültig.";
+sonst:
+    wenn (zahl % 5 == 0) dann:
+        ausgabe:"5";
+    ende wenn;
+        wenn (zahl % 7 == 0) dann:
+            ausgabe:"7";
+        ende wenn;
+ende wenn;
+
+    

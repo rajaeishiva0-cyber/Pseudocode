@@ -1,0 +1,11 @@
+double grundgehalt=3000;
+double gehalt=grundgehalt;
+double gerenze=10000;
+double bonus=1000;
+double umsatz;
+Ausgabe: "Bitte geben Sie Ihren Umsatz ein:";
+Eingabe: umsatz;
+wenn (umsatz > gerenze) dann:
+    grundgehalt=grundgehalt+bonus;
+ende wenn;
+Ausgabe: gehalt;
